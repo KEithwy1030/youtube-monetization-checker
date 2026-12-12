@@ -1,0 +1,10 @@
+# YouTube Monetization Checker
+
+> Free unofficial tool that checks whether a YouTube channel meets YouTube Partner Program (YPP) eligibility thresholds — under today's rules (1,000 subscribers + 4,000 qualified watch hours in 12 months, or 10M qualified Shorts views in 90 days), under the Feb 1, 2027 rules (8,000 watch hours or 20M Shorts views), and the 500-subscriber early-access tier. It shows the exact gap and estimates whether the creator's current pace beats the Feb 1, 2027 deadline. Rules last checked against YouTube Help on December 12, 2026. Not affiliated with YouTube or Google.
+
+Base URL: https://__DOMAIN__/
+
+## Pages
+
+- [YouTube Monetization Checker](https://__DOMAIN__/): eligibility checker with progress bars for current, 2027, and early-access tiers
+- [Privacy](https://__DOMAIN__/privacy.html): what data the site collects
