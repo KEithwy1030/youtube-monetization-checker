@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://youtube-monetization-checker-jet.vercel.app/sitemap.xml
+Sitemap: https://youtube-monetization-checker-rust.vercel.app/sitemap.xml
